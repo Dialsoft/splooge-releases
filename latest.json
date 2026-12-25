@@ -1,0 +1,14 @@
+{
+ "version": "0.1.1",
+ "notes": "Changed\n- The first window fits on small screens.\n- SPLOOGE.EXE --update installs a newer version without asking, for remote\n  management tools.\n- Every build is now tried on real Windows before it goes out: installing,\n  playing, media keys, updating and uninstalling.",
+ "setup": {
+  "url": "https://github.com/Dialsoft/splooge-releases/releases/download/v0.1.1/SPLOOGE-v0.1.1-Setup.exe",
+  "sha256": "79adfd416e7f5dadc259040dd745ec07cf29158d9bdc80818f3e34c26a8a3a81",
+  "size": 4093341
+ },
+ "exe": {
+  "url": "https://github.com/Dialsoft/splooge-releases/releases/download/v0.1.1/SPLOOGE.EXE",
+  "sha256": "e828660463af91eb1c76bcf618d49631371618c74e810ddbbfb36554aea0c479",
+  "size": 10443264
+ }
+}
