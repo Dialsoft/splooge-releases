@@ -1,14 +1,14 @@
 {
- "version": "0.1.1",
- "notes": "Changed\n- The first window fits on small screens.\n- SPLOOGE.EXE --update installs a newer version without asking, for remote\n  management tools.\n- Every build is now tried on real Windows before it goes out: installing,\n  playing, media keys, updating and uninstalling.",
+ "version": "0.1.2",
+ "notes": "New\n- A page for every artist: their story and photo, buttons to their official\n  website, Bandcamp, YouTube, concerts and more, and the whole discography\n  with covers.  Albums you have are marked; click one to see its songs.\n  Press I, or click \"About the artist\".\n- Songs without a cover get the one of their album.  Your music files are not\n  changed; an option also saves the cover next to the music.\n- All of this is free and open: MusicBrainz, the Cover Art Archive and\n  Wikipedia.  Only names of artists and albums are sent.  Preferences > Online\n  turns it off.\n- One click on a song now plays it.  Preferences > Behavior (or the View menu)\n  goes back to two clicks.\n\nChanged\n- The scroll bar next to the songs is twice as wide and easier to see.\n  Preferences > Look sets its width.",
  "setup": {
-  "url": "https://github.com/Dialsoft/splooge-releases/releases/download/v0.1.1/SPLOOGE-v0.1.1-Setup.exe",
-  "sha256": "79adfd416e7f5dadc259040dd745ec07cf29158d9bdc80818f3e34c26a8a3a81",
-  "size": 4093341
+  "url": "https://github.com/Dialsoft/splooge-releases/releases/download/v0.1.2/SPLOOGE-v0.1.2-Setup.exe",
+  "sha256": "92b3d6e5803821b75b45f4cd4d6f30886363555d185947fe537a72dc0aa6d737",
+  "size": 4179370
  },
  "exe": {
-  "url": "https://github.com/Dialsoft/splooge-releases/releases/download/v0.1.1/SPLOOGE.EXE",
-  "sha256": "e828660463af91eb1c76bcf618d49631371618c74e810ddbbfb36554aea0c479",
-  "size": 10443264
+  "url": "https://github.com/Dialsoft/splooge-releases/releases/download/v0.1.2/SPLOOGE.EXE",
+  "sha256": "af60a3f55e08a962d17c79375de01e6fb68f3beb4093e29695befda30aff3b04",
+  "size": 10735616
  }
 }
