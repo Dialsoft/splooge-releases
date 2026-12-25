@@ -1,0 +1,45 @@
+# Splooge release notes
+
+> The client of the Splooge file sharing program, come back as a music player
+>
+> By Marc (Dialsoft) and Claude (Anthropic AI).
+
+Newest first.  Every version stays listed here, and the same notes are in the
+program under Help > Release Notes.
+
+## v0.1.1 (2026-12-25) Tried on real Windows
+
+Changed
+- The first window fits on small screens.
+- SPLOOGE.EXE --update installs a newer version without asking, for remote
+  management tools.
+- Every build is now tried on real Windows before it goes out: installing,
+  playing, media keys, updating and uninstalling.
+
+## v0.1.0 (2026-12-25) The bolt is back
+
+New
+- Splooge is now a music player.  The file sharing part (server, buddy list,
+  chat, transfers) is not in it: it plays the music on your own computer.
+- Written new in Rust: one small program file, no runtimes, no player from
+  Windows needed.  Also works over Remote Desktop and on Windows Server.
+- Plays MP3, MP2, FLAC, OGG Vorbis, WAV, AIFF, M4A/AAC, Apple Lossless, CAF
+  and MKA.  Songs follow each other without a gap, or with a crossfade.
+- The logo of 2001, redrawn: the ring shows how far the song is, the bolt
+  jumps with the bass and the spectrum stands around it.  Click it for the
+  cover, bars or wave.
+- Music library: finds the songs in your folders, reads their tags, browses by
+  artist, album, genre, folder or kind of file, and searches as you type.
+- Queue, playlists (also opens and saves .m3u8), shuffle that plays every song
+  once, repeat, most played, recently added, sleep timer.
+- 10-band equalizer with presets, loudness leveling (ReplayGain), choice of
+  sound output.  When a headset is unplugged, the music moves to what is left.
+- From the old client: Jump To a File (J), Locate File, Open With Registered
+  Player, the tips, Ctrl-P for Preferences, and the startup animation (in
+  Help > About).
+- Light, dark and "Splooge 2001" colors, all changes work at once.
+- Installer and portable version, updates itself (asks first).
+
+Not yet
+- WMA and Opus files.
+- Editing tags.

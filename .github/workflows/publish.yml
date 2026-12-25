@@ -1,0 +1,14 @@
+# Makes a GitHub release for every folder dist/vX.Y.Z that has none yet.
+name: Publish
+on: { push: { branches: [main] } }
+permissions: { contents: write }
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          for d in dist/v*; do t=$(basename "$d")
+            gh release view "$t" >/dev/null 2>&1 || gh release create "$t" "$d"/*.EXE "$d"/*.exe "$d"/*.zip --title "Splooge $t" --notes-file "$d/notes.md"
+          done
