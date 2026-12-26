@@ -1,7 +1,7 @@
 {
- "version": "0.1.0",
- "apk": "https://github.com/Dialsoft/splooge-releases/releases/download/android-v0.1.0/Splooge.apk",
- "sha256": "dff754b67fefc7dccd424533c4c151e36cd89c5b57836f2308364bea52b744e8",
- "size": 1017988,
- "notes": "- Plays the music on your phone, with the screen off too, and with buttons on the lock screen, on headsets and on watches.\n- The bolt of 2001: the ring shows how far the song is, the bolt jumps with the bass, the bars dance around it. Tap it for the cover.\n- A page for every artist: their story and photo, buttons to their official website, Bandcamp, YouTube, concerts and more, and the whole discography with covers. Free and open: MusicBrainz, the Cover Art Archive and Wikipedia.\n- Finds missing covers. Your music files are not changed.\n- A wide scroll bar in every list. Drag it to get anywhere at once.\n- One tap plays. The three dots next to a song show the rest: play next, playlists, favorites, share.\n- Songs, artists, albums, playlists, folders and genres, with a search over everything.\n- Equalizer, same loudness for all songs, sleep timer.\n- Light, dark and Splooge 2001 colors.\n- Updates itself."
+ "version": "0.1.1",
+ "apk": "https://github.com/Dialsoft/splooge-releases/releases/download/android-v0.1.1/Splooge.apk",
+ "sha256": "7190aa364561a63f3b77d22e09ce178fcc5ab8794486c1621975ac4e90f735ca",
+ "size": 1018264,
+ "notes": "- Fixed: Splooge could miss telling you about a new version."
 }
