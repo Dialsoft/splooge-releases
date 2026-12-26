@@ -1,14 +1,14 @@
 {
- "version": "0.1.2",
- "notes": "New\n- A page for every artist: their story and photo, buttons to their official\n  website, Bandcamp, YouTube, concerts and more, and the whole discography\n  with covers.  Albums you have are marked; click one to see its songs.\n  Press I, or click \"About the artist\".\n- Songs without a cover get the one of their album.  Your music files are not\n  changed; an option also saves the cover next to the music.\n- All of this is free and open: MusicBrainz, the Cover Art Archive and\n  Wikipedia.  Only names of artists and albums are sent.  Preferences > Online\n  turns it off.\n- One click on a song now plays it.  Preferences > Behavior (or the View menu)\n  goes back to two clicks.\n\nChanged\n- The scroll bar next to the songs is twice as wide and easier to see.\n  Preferences > Look sets its width.",
+ "version": "0.2.0",
+ "notes": "New\n- All your music on all your computers.  Preferences > My Machines: turn on\n  sharing, click Show a Code on one computer and type the code on the other.\n  That is needed once.  From then on each one lists and plays the songs of the\n  others, for as long as they are on and Splooge is open there.\n- Splooge for Android (0.2.0) joins in too: scan the code with the phone.\n- Only machines you linked yourself get in.  Everything between them is\n  encrypted, and nothing goes through a server.  For now this works inside\n  your own network, not from outside.\n- Songs that are only in OneDrive's cloud are listed too, and Windows fetches\n  them when they are played.\n- A song that is on several machines is listed once (can be changed).\n- \"Open Splooge when Windows starts\", small, so its music is always there.\n- The installer lets Splooge through the Windows Firewall for your own network\n  only.",
  "setup": {
-  "url": "https://github.com/Dialsoft/splooge-releases/releases/download/v0.1.2/SPLOOGE-v0.1.2-Setup.exe",
-  "sha256": "92b3d6e5803821b75b45f4cd4d6f30886363555d185947fe537a72dc0aa6d737",
-  "size": 4179370
+  "url": "https://github.com/Dialsoft/splooge-releases/releases/download/v0.2.0/SPLOOGE-v0.2.0-Setup.exe",
+  "sha256": "e4ad12169dcc29cc5a8549ef167ecde33773d348f85179638649eba40afcdbe1",
+  "size": 4833231
  },
  "exe": {
-  "url": "https://github.com/Dialsoft/splooge-releases/releases/download/v0.1.2/SPLOOGE.EXE",
-  "sha256": "af60a3f55e08a962d17c79375de01e6fb68f3beb4093e29695befda30aff3b04",
-  "size": 10735616
+  "url": "https://github.com/Dialsoft/splooge-releases/releases/download/v0.2.0/SPLOOGE.EXE",
+  "sha256": "b1d508f50fb07a783180360bbe96ca8c0fc670ce2990e101e92689b7db9bed56",
+  "size": 12337152
  }
 }
