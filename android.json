@@ -1,7 +1,7 @@
 {
- "version": "0.1.1",
- "apk": "https://github.com/Dialsoft/splooge-releases/releases/download/android-v0.1.1/Splooge.apk",
- "sha256": "7190aa364561a63f3b77d22e09ce178fcc5ab8794486c1621975ac4e90f735ca",
- "size": 1018264,
- "notes": "- Fixed: Splooge could miss telling you about a new version."
+ "version": "0.2.0",
+ "apk": "https://github.com/Dialsoft/splooge-releases/releases/download/android-v0.2.0/Splooge.apk",
+ "sha256": "27b0f41a360469a50f773d5e4b1abe9e7d58320670e722c76ef1f65a921b0c58",
+ "size": 1061776,
+ "notes": "- New: play the music that is on your Windows computers. In Splooge for Windows (0.2.0 or newer) open File > Preferences > My Machines, turn on sharing, click Show a Code and scan it with the phone's camera. That is needed once.\n- Songs you heard stay on the phone up to a size you choose. \"Keep on this phone\" in a song's menu, or an album's, keeps music for good, so it plays anywhere.\n- Encrypted, only your own machines, and no server in between. For now this works in your own network; the computer has to be on with Splooge open.\n- A song that is on both the phone and a computer is listed once."
 }
