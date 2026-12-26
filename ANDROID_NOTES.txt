@@ -1,5 +1,12 @@
 Splooge for Android
 
+Version 0.2.0 (2026-12-26) The music on your computers
+
+- New: play the music that is on your Windows computers. In Splooge for Windows (0.2.0 or newer) open File > Preferences > My Machines, turn on sharing, click Show a Code and scan it with the phone's camera. That is needed once.
+- Songs you heard stay on the phone up to a size you choose. "Keep on this phone" in a song's menu, or an album's, keeps music for good, so it plays anywhere.
+- Encrypted, only your own machines, and no server in between. For now this works in your own network; the computer has to be on with Splooge open.
+- A song that is on both the phone and a computer is listed once.
+
 Version 0.1.1 (2026-12-25) Tells you about updates
 
 - Fixed: Splooge could miss telling you about a new version.
