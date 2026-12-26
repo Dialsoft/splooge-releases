@@ -12,3 +12,8 @@ jobs:
           for d in dist/v*; do t=$(basename "$d")
             gh release view "$t" >/dev/null 2>&1 || gh release create "$t" "$d"/SPLOOGE.EXE "$d"/*-Setup.exe "$d"/*.zip --title "Splooge $t" --notes-file "$d/notes.md"
           done
+
+          # Splooge for Android has its own numbers: dist/android-vX.Y.Z
+          for d in dist/android-v*; do [ -d "$d" ] || continue; t=$(basename "$d")
+            gh release view "$t" >/dev/null 2>&1 || gh release create "$t" "$d"/Splooge.apk --latest=false --title "Splooge for Android ${t#android-}" --notes-file "$d/notes.md"
+          done
