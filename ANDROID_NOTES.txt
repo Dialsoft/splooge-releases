@@ -1,5 +1,9 @@
 Splooge for Android
 
+Version 0.1.1 (2026-12-25) Tells you about updates
+
+- Fixed: Splooge could miss telling you about a new version.
+
 Version 0.1.0 (2026-12-25) First one on the phone
 
 - Plays the music on your phone, with the screen off too, and with buttons on the lock screen, on headsets and on watches.
