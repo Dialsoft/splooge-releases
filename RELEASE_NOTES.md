@@ -7,6 +7,21 @@
 Newest first.  Every version stays listed here, and the same notes are in the
 program under Help > Release Notes.
 
+## v0.4.0 (2026-12-27) Baked hot
+
+New
+- The CD page is a show now.  Every drive has its disc, printed with the album's
+  cover, spinning.  It lights up from the inside out exactly where the laser
+  reads, with sparks, a glowing trail, and flames that grow with the speed.
+  Damaged spots are marked in red where they are on the disc.
+- The sound of the whole CD is drawn while it is read.
+- Much more to see: the edition and label, which track and which pass, percent,
+  time left, reading speed as a curve, megabytes, and damaged spots rescued.
+- Your pile: CDs done out of how many, songs, hours of music, disk space, your
+  pace, and how many hours are still to go.
+- A wall of covers of all your CDs.  Click one to see its songs.
+- "Animations" on the CD page turns the show off and leaves the numbers.
+
 ## v0.3.0 (2026-12-27) Rip your CDs
 
 New
