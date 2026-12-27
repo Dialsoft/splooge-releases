@@ -1,14 +1,14 @@
 {
- "version": "0.3.0",
- "notes": "New\n- Rip CDs, on the left or in the File menu.\n  Automatic: put a CD in, and Splooge names it, rips it, saves it with its cover\n  and ejects it.  Then the next one.  No clicks, and it works while minimized.\n  Manual: see the CD first, correct names, leave out tracks, click Rip.\n- Several CD drives work at the same time.\n- Every track is read twice and compared.  Doubtful spots are read again and\n  again; what stays doubtful is marked, so you know which CD to clean.\n- FLAC (an exact copy, checked against the CD after writing) or MP3 up to 320.\n- Names come from MusicBrainz.  CDs it does not know are ripped anyway and wait\n  under \"To check\", together with names that are only a guess.  Naming one\n  later renames its files too.\n- Splooge remembers which CDs are done and gives them back at once.",
+ "version": "0.4.0",
+ "notes": "New\n- The CD page is a show now.  Every drive has its disc, printed with the album's\n  cover, spinning.  It lights up from the inside out exactly where the laser\n  reads, with sparks, a glowing trail, and flames that grow with the speed.\n  Damaged spots are marked in red where they are on the disc.\n- The sound of the whole CD is drawn while it is read.\n- Much more to see: the edition and label, which track and which pass, percent,\n  time left, reading speed as a curve, megabytes, and damaged spots rescued.\n- Your pile: CDs done out of how many, songs, hours of music, disk space, your\n  pace, and how many hours are still to go.\n- A wall of covers of all your CDs.  Click one to see its songs.\n- \"Animations\" on the CD page turns the show off and leaves the numbers.",
  "setup": {
-  "url": "https://github.com/Dialsoft/splooge-releases/releases/download/v0.3.0/SPLOOGE-v0.3.0-Setup.exe",
-  "sha256": "baa6782311ccda56fc33117cb65fd568e92ca25d5ab5329ff5002b6349ca0021",
-  "size": 5141077
+  "url": "https://github.com/Dialsoft/splooge-releases/releases/download/v0.4.0/SPLOOGE-v0.4.0-Setup.exe",
+  "sha256": "6161cc7ed3ad6b9e3ebe1415459e04ed95aad5636eb3077c561faee7b67fbe31",
+  "size": 5186463
  },
  "exe": {
-  "url": "https://github.com/Dialsoft/splooge-releases/releases/download/v0.3.0/SPLOOGE.EXE",
-  "sha256": "43b4bbc04d6e5e4cd0e402c6afd26d2f9d4a29662b2d70f2c099783ead598034",
-  "size": 13280768
+  "url": "https://github.com/Dialsoft/splooge-releases/releases/download/v0.4.0/SPLOOGE.EXE",
+  "sha256": "885cf8d60494560d3e1b8158e1127ddcb26fc74297fe8a53ef5d544b2ee071bf",
+  "size": 13410816
  }
 }
