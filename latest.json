@@ -1,14 +1,14 @@
 {
- "version": "0.4.1",
- "notes": "Fixed\n- \"#\" now counts the songs of a list: 1, 2, 3...  It used to show the track\n  number, which started over with every album.  That has its own column, Track.\n- A song that is in your folders several times is listed once, in its best\n  quality.  \"Duplicates\" on the left shows all copies and where they are.\n  Different versions (live, longer) are not treated as copies.\n- Two albums with the same title, such as \"Greatest Hits\", are two albums.\n- \"House of Lords\" and \"House Of Lords\", \"&\" and \"and\", with and without \"The\":\n  one artist.  The number behind a name is always what a click shows.\n- Compilations without an album artist stay together as one album.\n- Songs that are only online in OneDrive get the right artist and album from\n  folders named \"Artist - Album\".\n- Songs are sorted by the artist you see; an album opens in track order.\n\nNew\n- An artist's songs on compilations are listed under the artist too.\n- Point at the number of songs to see what was left out, and which files cannot\n  be played.  \"Search All Songs\" when you search inside a smaller list.",
+ "version": "0.5.0",
+ "notes": "New\n- Forgot the name of a song?  Press the down arrow: every song starts playing the\n  moment you reach it, at its first note.  Right jumps ahead in it.  Enter keeps\n  it, Esc goes back to what was playing before, at the same place.\n- Scan plays a few seconds of each song in the list, one after the other.  Press\n  Enter or the space bar when you hear the right one.\n- Just start typing, in any list: Splooge searches everything.  Artists and\n  albums with these words are offered above the songs.  Esc ends the search.\n- One row of big buttons: Songs, Artists, Albums, Genres, Folders, Playlists,\n  Queue, Rip CDs (Ctrl+1 to Ctrl+8).  Each one opens where you left it.\n- Artists, albums and folders have the whole left side.  Albums show their covers.\n  Tab goes to that list and back, and the arrow keys work there too.\n- The bolt has moved to the right, with the songs that come next below it.\n- The big buttons are in the middle at the bottom, with the cover on the left.\n  Click the cover to find the playing song in the list.\n- F1 shows all keys on one page.\n- Dragging the scroll bar shows the letter you are at.\n- In Preferences: height of the lines, how long Scan plays, where a song starts\n  when you listen through a list, and more.\n\nChanged\n- Letters now search, so four keys moved: Ctrl+J, Ctrl+I, Ctrl+M and Ctrl+S.\n- Linked machines get each song once.",
  "setup": {
-  "url": "https://github.com/Dialsoft/splooge-releases/releases/download/v0.4.1/SPLOOGE-v0.4.1-Setup.exe",
-  "sha256": "8f8ba6ffe7a4bef8c5a6d46a87873ca14ddda3d5ee866a65160754b36eb044cd",
-  "size": 5212301
+  "url": "https://github.com/Dialsoft/splooge-releases/releases/download/v0.5.0/SPLOOGE-v0.5.0-Setup.exe",
+  "sha256": "94528899a7e0fef382679cca0f434cc01e25c440bb18e423565ce81b556bda36",
+  "size": 5251350
  },
  "exe": {
-  "url": "https://github.com/Dialsoft/splooge-releases/releases/download/v0.4.1/SPLOOGE.EXE",
-  "sha256": "d45636316fa7aa1ec21459d80927aa3e6fe4d1da3e5646f28e08dc1096e28fb1",
-  "size": 13494272
+  "url": "https://github.com/Dialsoft/splooge-releases/releases/download/v0.5.0/SPLOOGE.EXE",
+  "sha256": "65c83bb80826519c9374c604f7550e5457a5a6f6e6bdd6347bf8c8b7ab8d57d8",
+  "size": 13614592
  }
 }
