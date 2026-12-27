@@ -1,14 +1,14 @@
 {
- "version": "0.2.0",
- "notes": "New\n- All your music on all your computers.  Preferences > My Machines: turn on\n  sharing, click Show a Code on one computer and type the code on the other.\n  That is needed once.  From then on each one lists and plays the songs of the\n  others, for as long as they are on and Splooge is open there.\n- Splooge for Android (0.2.0) joins in too: scan the code with the phone.\n- Only machines you linked yourself get in.  Everything between them is\n  encrypted, and nothing goes through a server.  For now this works inside\n  your own network, not from outside.\n- Songs that are only in OneDrive's cloud are listed too, and Windows fetches\n  them when they are played.\n- A song that is on several machines is listed once (can be changed).\n- \"Open Splooge when Windows starts\", small, so its music is always there.\n- The installer lets Splooge through the Windows Firewall for your own network\n  only.",
+ "version": "0.3.0",
+ "notes": "New\n- Rip CDs, on the left or in the File menu.\n  Automatic: put a CD in, and Splooge names it, rips it, saves it with its cover\n  and ejects it.  Then the next one.  No clicks, and it works while minimized.\n  Manual: see the CD first, correct names, leave out tracks, click Rip.\n- Several CD drives work at the same time.\n- Every track is read twice and compared.  Doubtful spots are read again and\n  again; what stays doubtful is marked, so you know which CD to clean.\n- FLAC (an exact copy, checked against the CD after writing) or MP3 up to 320.\n- Names come from MusicBrainz.  CDs it does not know are ripped anyway and wait\n  under \"To check\", together with names that are only a guess.  Naming one\n  later renames its files too.\n- Splooge remembers which CDs are done and gives them back at once.",
  "setup": {
-  "url": "https://github.com/Dialsoft/splooge-releases/releases/download/v0.2.0/SPLOOGE-v0.2.0-Setup.exe",
-  "sha256": "e4ad12169dcc29cc5a8549ef167ecde33773d348f85179638649eba40afcdbe1",
-  "size": 4833231
+  "url": "https://github.com/Dialsoft/splooge-releases/releases/download/v0.3.0/SPLOOGE-v0.3.0-Setup.exe",
+  "sha256": "baa6782311ccda56fc33117cb65fd568e92ca25d5ab5329ff5002b6349ca0021",
+  "size": 5141077
  },
  "exe": {
-  "url": "https://github.com/Dialsoft/splooge-releases/releases/download/v0.2.0/SPLOOGE.EXE",
-  "sha256": "b1d508f50fb07a783180360bbe96ca8c0fc670ce2990e101e92689b7db9bed56",
-  "size": 12337152
+  "url": "https://github.com/Dialsoft/splooge-releases/releases/download/v0.3.0/SPLOOGE.EXE",
+  "sha256": "43b4bbc04d6e5e4cd0e402c6afd26d2f9d4a29662b2d70f2c099783ead598034",
+  "size": 13280768
  }
 }
