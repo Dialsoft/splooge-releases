@@ -1,0 +1,8 @@
+- The Splooge bolt now dances on the main screen too, next to the name, and the bars of the music move behind the small player. Tap the bolt for the big player.
+- In the big player every beat throws a ring and sparks, and lightning runs along the bolt. With the cover showing, a small bolt keeps dancing in the corner; tap to switch.
+- Updating is one tap: "Update now". Splooge closes when it is done; open it again and the music goes on. Android asks for permission the first time; after that it does not ask on Android 12 and newer.
+- Updates also install when you leave Splooge and nothing plays. "Check for updates" is in the menu with the three dots.
+- A song that is there several times is listed once, in its best copy.
+- "House of Lords" and "House Of Lords", "&" and "and", with and without "The": one artist. "Santana feat. Rob Thomas" is listed under Santana.
+- Albums with the same title by different bands are different albums, and collections of many singers stay together.
+- Fixed: the keyboard could stay open over the player after a search.
