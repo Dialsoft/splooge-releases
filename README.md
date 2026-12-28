@@ -17,7 +17,7 @@ The music player with the lightning bolt. Free, for Windows 10, 11 and Server (6
 
 ## Splooge for Windows
 
-Forgot the name of a song? Press the down arrow: every song starts playing as you reach it, and Esc brings back what was playing before. Or just type, in any list. Plays MP3, FLAC, OGG, M4A, WAV and more, without gaps between songs. Playlists, search as you type, 10-band equalizer, light, dark and "Splooge 2001" colors. It updates itself, and asks first.
+A real player with a display, a spectrum and a queue you can drag around, light shows that fill the screen, a small player that stays in front, favorites, mixes, AutoDJ and lyrics. Forgot the name of a song? Press the down arrow: every song starts playing as you reach it, and Esc brings back what was playing before. Or just type, in any list. Plays MP3, FLAC, OGG, M4A, WAV and more, without gaps between songs. Playlists, search as you type, 10-band equalizer, seven sets of colors, light and dark. It updates itself, and asks first.
 
 Splooge is not code-signed yet, so Windows may show a blue box the first time: choose **More info**, then **Run anyway**.
 
