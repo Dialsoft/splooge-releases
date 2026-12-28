@@ -13,7 +13,7 @@ The music player with the lightning bolt. Free, for Windows 10, 11 and Server (6
 
 ![Splooge on Android](img/android.png)
 
-**[Download Splooge.apk](https://github.com/Dialsoft/splooge-releases/releases/download/android-v0.3.0/Splooge.apk)** for Android 8.0 and newer (1 MB). Open the file on the phone; the first time, Android asks whether your browser may install apps. Later versions come from inside Splooge. [What's new](ANDROID_NOTES.txt)
+**[Download Splooge.apk](https://github.com/Dialsoft/splooge-releases/releases/download/android-v0.4.0/Splooge.apk)** for Android 8.0 and newer (1 MB). Open the file on the phone; the first time, Android asks whether your browser may install apps. Later versions come from inside Splooge. [What's new](ANDROID_NOTES.txt)
 
 ## Splooge for Windows
 

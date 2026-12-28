@@ -1,0 +1,9 @@
+- Four light shows in the big player, driven by the music: Warp speed, Neon city, Tunnel and Thunderstorm. Tap the picture for the next one.
+- Full screen: the symbol with the four corners. The shows take turns by themselves; Back ends it.
+- The lights take their colors from the album's cover, and change with the song.
+- Updating is one big golden card at the top: tap anywhere on it. The new version is usually fetched already, so it only has to be installed.
+- Your version now stands under the name on the main screen. Tap it to look for a newer one.
+- Forgot the name of a song? Scan plays a few seconds of each one. "This is it" plays on, "Back" returns to what was playing before, at the same place.
+- The song that plays has dancing bars in the list, the top of the screen glows with the bass, and beats run away from the play button.
+- The bolt strikes when Splooge starts.
+- New in the settings: all of this can be changed or turned off.
