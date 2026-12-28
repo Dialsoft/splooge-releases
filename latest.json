@@ -1,14 +1,14 @@
 {
- "version": "0.6.0",
- "notes": "New\n- The player is a real one now, at the top of the window: a display with a big\n  glowing clock, the title, the cover, facts about the file and a spectrum.\n  Next to it the Splooge bolt, always moving with the music.  Rather at the\n  bottom?  Preferences > Look.\n- The queue is always there, on the right.  Drag songs to another place, take\n  them out with the X, save it all as a playlist.\n- Light shows: Warp Speed, Neon City, Tunnel and Thunderstorm.  They move with\n  the beat and take their colors from the cover.  Click the picture for the next\n  one.  F11 puts them on the whole screen.\n- A small player that stays in front of your other windows: Ctrl+W, and Ctrl+W\n  again to come back.\n- Favorites: click the heart next to a song, or press Ctrl+L.  They have their\n  own list under Songs.\n- Play a Mix Like This (right-click a song): a new queue of songs that go with\n  it.  AutoDJ, above the queue, adds such songs when it runs out, so the music\n  never ends.\n- Lyrics, next to the queue: from the music file, from an .lrc or .txt file next\n  to it, or from the free collection LRCLIB.  When they have times, the line that\n  is sung lights up, and a click on a line goes there.\n- The letter keys Z X C V B can work the player, with J, S, R and L.  Turn this on\n  in Preferences > Behavior; typing then does not search by itself.\n- New colors: Neon, Green Glass and Amber.\n- Preferences for all of it: size of a mix, colors from the cover, another show\n  with every song, and more.\n\nChanged\n- \"Bolt\" as the picture on the right became Warp Speed, because the bolt is in the\n  player now.  The old picture is still in the list.\n- The Preferences scroll when the window is small.",
+ "version": "0.7.0",
+ "notes": "New\n- Favorites, playlists and play counts are the same on all your linked machines,\n  computers and phones.  Click a heart here, and it is there too as soon as the\n  two see each other.  The newest change wins, deleted lists are deleted\n  everywhere, and plays are added up.\n- It works across folders and kinds of file: a song is recognized by its file, or\n  by artist, title and album.  A song that is not on this machine keeps its place\n  in the playlist and shows up when it arrives.\n- What you have now is kept: the first time, the lists of all machines are put\n  together.  To keep a machine to itself, turn this off in Preferences > My\n  Machines > More.\n- Needs version 0.7 on every computer, and 0.5 on the phone.",
  "setup": {
-  "url": "https://github.com/Dialsoft/splooge-releases/releases/download/v0.6.0/SPLOOGE-v0.6.0-Setup.exe",
-  "sha256": "a4c6f07848f632cc8e513c8aee95b4cf55c21eeed0bc421d6a4c4cbac87cc3b8",
-  "size": 5329555
+  "url": "https://github.com/Dialsoft/splooge-releases/releases/download/v0.7.0/SPLOOGE-v0.7.0-Setup.exe",
+  "sha256": "ee1c229664e5887646f5cd6c313df4eca4265e56284696cc9a268633a63c4bbf",
+  "size": 5367091
  },
  "exe": {
-  "url": "https://github.com/Dialsoft/splooge-releases/releases/download/v0.6.0/SPLOOGE.EXE",
-  "sha256": "ddb5d5a1275c6d13ff5d966f719e75b12f4eb5f31f59e656612420c4297329a7",
-  "size": 13877760
+  "url": "https://github.com/Dialsoft/splooge-releases/releases/download/v0.7.0/SPLOOGE.EXE",
+  "sha256": "a9d54329c9d9dad690db017c43fb166a09ce5ce14d52471ba4e685ac3056adb7",
+  "size": 13988864
  }
 }

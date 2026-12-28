@@ -1,7 +1,7 @@
 {
- "version": "0.4.0",
- "apk": "https://github.com/Dialsoft/splooge-releases/releases/download/android-v0.4.0/Splooge.apk",
- "sha256": "0e88d5166d4e9371fb0454029e13f26e9d8ba8da61ef2e10d94f92005aa9f1c3",
- "size": 1085844,
- "notes": "- Four light shows in the big player, driven by the music: Warp speed, Neon city, Tunnel and Thunderstorm. Tap the picture for the next one.\n- Full screen: the symbol with the four corners. The shows take turns by themselves; Back ends it.\n- The lights take their colors from the album's cover, and change with the song.\n- Updating is one big golden card at the top: tap anywhere on it. The new version is usually fetched already, so it only has to be installed.\n- Your version now stands under the name on the main screen. Tap it to look for a newer one.\n- Forgot the name of a song? Scan plays a few seconds of each one. \"This is it\" plays on, \"Back\" returns to what was playing before, at the same place.\n- The song that plays has dancing bars in the list, the top of the screen glows with the bass, and beats run away from the play button.\n- The bolt strikes when Splooge starts.\n- New in the settings: all of this can be changed or turned off."
+ "version": "0.5.0",
+ "apk": "https://github.com/Dialsoft/splooge-releases/releases/download/android-v0.5.0/Splooge.apk",
+ "sha256": "159f3030066acbfbc56b034f67e4ea292ae1ba7f2957b77175441d2bcc172da9",
+ "size": 1095292,
+ "notes": "- Favorites, playlists and how often you played a song are the same on the phone and on your linked computers. A heart here is a heart there, as soon as they see each other. The newest change wins, and plays are added up.\n- A song is recognized by its file, or by artist, title and album, so it does not matter in which folder it is, or that one machine has the FLAC and the other the MP3.\n- What you have now is kept: the first time, the lists of all machines are put together.\n- Typing a search is not disturbed any more when a computer shows up or its music changes.\n- Needs Splooge 0.7 on the computer. Can be turned off in the settings, under My computers."
 }
