@@ -1,14 +1,14 @@
 {
- "version": "0.5.0",
- "notes": "New\n- Forgot the name of a song?  Press the down arrow: every song starts playing the\n  moment you reach it, at its first note.  Right jumps ahead in it.  Enter keeps\n  it, Esc goes back to what was playing before, at the same place.\n- Scan plays a few seconds of each song in the list, one after the other.  Press\n  Enter or the space bar when you hear the right one.\n- Just start typing, in any list: Splooge searches everything.  Artists and\n  albums with these words are offered above the songs.  Esc ends the search.\n- One row of big buttons: Songs, Artists, Albums, Genres, Folders, Playlists,\n  Queue, Rip CDs (Ctrl+1 to Ctrl+8).  Each one opens where you left it.\n- Artists, albums and folders have the whole left side.  Albums show their covers.\n  Tab goes to that list and back, and the arrow keys work there too.\n- The bolt has moved to the right, with the songs that come next below it.\n- The big buttons are in the middle at the bottom, with the cover on the left.\n  Click the cover to find the playing song in the list.\n- F1 shows all keys on one page.\n- Dragging the scroll bar shows the letter you are at.\n- In Preferences: height of the lines, how long Scan plays, where a song starts\n  when you listen through a list, and more.\n\nChanged\n- Letters now search, so four keys moved: Ctrl+J, Ctrl+I, Ctrl+M and Ctrl+S.\n- Linked machines get each song once.",
+ "version": "0.6.0",
+ "notes": "New\n- The player is a real one now, at the top of the window: a display with a big\n  glowing clock, the title, the cover, facts about the file and a spectrum.\n  Next to it the Splooge bolt, always moving with the music.  Rather at the\n  bottom?  Preferences > Look.\n- The queue is always there, on the right.  Drag songs to another place, take\n  them out with the X, save it all as a playlist.\n- Light shows: Warp Speed, Neon City, Tunnel and Thunderstorm.  They move with\n  the beat and take their colors from the cover.  Click the picture for the next\n  one.  F11 puts them on the whole screen.\n- A small player that stays in front of your other windows: Ctrl+W, and Ctrl+W\n  again to come back.\n- Favorites: click the heart next to a song, or press Ctrl+L.  They have their\n  own list under Songs.\n- Play a Mix Like This (right-click a song): a new queue of songs that go with\n  it.  AutoDJ, above the queue, adds such songs when it runs out, so the music\n  never ends.\n- Lyrics, next to the queue: from the music file, from an .lrc or .txt file next\n  to it, or from the free collection LRCLIB.  When they have times, the line that\n  is sung lights up, and a click on a line goes there.\n- The letter keys Z X C V B can work the player, with J, S, R and L.  Turn this on\n  in Preferences > Behavior; typing then does not search by itself.\n- New colors: Neon, Green Glass and Amber.\n- Preferences for all of it: size of a mix, colors from the cover, another show\n  with every song, and more.\n\nChanged\n- \"Bolt\" as the picture on the right became Warp Speed, because the bolt is in the\n  player now.  The old picture is still in the list.\n- The Preferences scroll when the window is small.",
  "setup": {
-  "url": "https://github.com/Dialsoft/splooge-releases/releases/download/v0.5.0/SPLOOGE-v0.5.0-Setup.exe",
-  "sha256": "94528899a7e0fef382679cca0f434cc01e25c440bb18e423565ce81b556bda36",
-  "size": 5251350
+  "url": "https://github.com/Dialsoft/splooge-releases/releases/download/v0.6.0/SPLOOGE-v0.6.0-Setup.exe",
+  "sha256": "a4c6f07848f632cc8e513c8aee95b4cf55c21eeed0bc421d6a4c4cbac87cc3b8",
+  "size": 5329555
  },
  "exe": {
-  "url": "https://github.com/Dialsoft/splooge-releases/releases/download/v0.5.0/SPLOOGE.EXE",
-  "sha256": "65c83bb80826519c9374c604f7550e5457a5a6f6e6bdd6347bf8c8b7ab8d57d8",
-  "size": 13614592
+  "url": "https://github.com/Dialsoft/splooge-releases/releases/download/v0.6.0/SPLOOGE.EXE",
+  "sha256": "ddb5d5a1275c6d13ff5d966f719e75b12f4eb5f31f59e656612420c4297329a7",
+  "size": 13877760
  }
 }
