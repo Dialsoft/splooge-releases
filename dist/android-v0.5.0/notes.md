@@ -1,0 +1,5 @@
+- Favorites, playlists and how often you played a song are the same on the phone and on your linked computers. A heart here is a heart there, as soon as they see each other. The newest change wins, and plays are added up.
+- A song is recognized by its file, or by artist, title and album, so it does not matter in which folder it is, or that one machine has the FLAC and the other the MP3.
+- What you have now is kept: the first time, the lists of all machines are put together.
+- Typing a search is not disturbed any more when a computer shows up or its music changes.
+- Needs Splooge 0.7 on the computer. Can be turned off in the settings, under My computers.
